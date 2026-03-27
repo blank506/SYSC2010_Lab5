@@ -17,4 +17,11 @@ Q3/What happens if the signal is constant at zero
 If the signal consists entirely of zeros, the maximum value is zero, and division cannot be performed. at the end the function returns 
 the original signal unchanged to avoid division by zero.
 
+
+
+
+
+#For the test cases output, i didnt know if i should have changed them, so that each case that passes it displays the pass message with what case it has tested. 
+#I also didnt know if ishould have given it wrong values on purpose and submitted the final lab witht some failed test cases, or maybe test it on my own(with wrong values) and then fix it so that all cases pass (good values)
+
 '''
